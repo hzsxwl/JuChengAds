@@ -1,0 +1,794 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16F5B4B741E145B5041E8064F7243D6D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		1B9C5E48878CDCC85F1E3580A9E6F1BF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		1BD8046F5E9EE69937B21739225317A4 /* JuChengAds-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 72E9065F464E812A95616A43915A396C /* JuChengAds-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2E7E74AB98C5B3EFB5C746731B0FB196 /* JuChengAds-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1373C04514A49DC98A106EF422562AC9 /* JuChengAds-dummy.m */; };
+		5E98FDA553C19E01179230DCFC645DE2 /* ReplaceMe.m in Sources */ = {isa = PBXBuildFile; fileRef = 4AF138460F0BF94BCF70700BE817AD19 /* ReplaceMe.m */; };
+		7242B11E068AD09DF87395E4A8082528 /* Pods-JuChengAds_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = AD80418982CD3E024FD5205E4E537C67 /* Pods-JuChengAds_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		87035F1652F82710F51EED130122A8AE /* Pods-JuChengAds_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 924212A7DC0DD97F81A574DF2FE2E528 /* Pods-JuChengAds_Tests-dummy.m */; };
+		87348781AD1E754D557A13FF30CAB32C /* Pods-JuChengAds_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = CE376917305A0E55A53C939FDABD042F /* Pods-JuChengAds_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BC49EF1E7BDEC5ECCC46A54BB9FD5139 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		D1C71901740E370DC374790A76C357EE /* Pods-JuChengAds_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 58FF8ADA895C9DB8F9C39D4F3509A25C /* Pods-JuChengAds_Example-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		22D9BF7189DC44D118211DA0BC3EBF17 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E24964C80E218AE3A14218B5DB5D2049;
+			remoteInfo = JuChengAds;
+		};
+		93571CB035F55825CD636088690564ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8E12D5CB5CDD7B6E29BA1A51A4021BD;
+			remoteInfo = "Pods-JuChengAds_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		109982FB21645BCA269C3991C82983CB /* Pods-JuChengAds_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-JuChengAds_Example-frameworks.sh"; sourceTree = "<group>"; };
+		1373C04514A49DC98A106EF422562AC9 /* JuChengAds-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "JuChengAds-dummy.m"; sourceTree = "<group>"; };
+		14C17A6C568CEBA76578F3E2539DF0C4 /* Pods-JuChengAds_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-JuChengAds_Example.modulemap"; sourceTree = "<group>"; };
+		1B4DC39F412027E2D7509FD57BEEFA26 /* JuChengAds-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "JuChengAds-prefix.pch"; sourceTree = "<group>"; };
+		22FC528FE5711507365A718A4941A50F /* Pods-JuChengAds_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-JuChengAds_Example"; path = Pods_JuChengAds_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2FAC0E5C3E6C9F1A3418389D8DCA30B2 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3C479ECA1A7CDB2E5C39227621F6A9F5 /* JuChengAds-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "JuChengAds-Info.plist"; sourceTree = "<group>"; };
+		3C6B9F9E224AF7C63154F7B09227E808 /* Pods-JuChengAds_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JuChengAds_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		477A350770A08743900E04C10BD6C9F9 /* Pods-JuChengAds_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-JuChengAds_Tests"; path = Pods_JuChengAds_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AF138460F0BF94BCF70700BE817AD19 /* ReplaceMe.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ReplaceMe.m; path = JuChengAds/Classes/ReplaceMe.m; sourceTree = "<group>"; };
+		58FF8ADA895C9DB8F9C39D4F3509A25C /* Pods-JuChengAds_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-JuChengAds_Example-dummy.m"; sourceTree = "<group>"; };
+		6A59F8D65298787165D93B74D9233691 /* JuChengAds */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = JuChengAds; path = JuChengAds.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		71EE906FEFE3552729168B9611D66E8D /* JuChengAds.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = JuChengAds.debug.xcconfig; sourceTree = "<group>"; };
+		72E9065F464E812A95616A43915A396C /* JuChengAds-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "JuChengAds-umbrella.h"; sourceTree = "<group>"; };
+		7DEF8B46995F8C598B6055A02B6A9107 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		81401840EC4F64509B0D7FD6862433CE /* Pods-JuChengAds_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JuChengAds_Example-Info.plist"; sourceTree = "<group>"; };
+		924212A7DC0DD97F81A574DF2FE2E528 /* Pods-JuChengAds_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-JuChengAds_Tests-dummy.m"; sourceTree = "<group>"; };
+		94EB1F79D60C57AFFFF4FADCD4E62289 /* Pods-JuChengAds_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JuChengAds_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		9977A353B2F24CD3823E78D6D0E0E6A0 /* Pods-JuChengAds_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JuChengAds_Tests-Info.plist"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A1047DE7DEE1222C223B18ABCDD8453A /* Pods-JuChengAds_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-JuChengAds_Tests.modulemap"; sourceTree = "<group>"; };
+		AD80418982CD3E024FD5205E4E537C67 /* Pods-JuChengAds_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-JuChengAds_Tests-umbrella.h"; sourceTree = "<group>"; };
+		AF38B840FEE413ECBE0FEEC19E8DC13D /* JuChengAds.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = JuChengAds.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		CE376917305A0E55A53C939FDABD042F /* Pods-JuChengAds_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-JuChengAds_Example-umbrella.h"; sourceTree = "<group>"; };
+		D10818D7E8A0B24C3C0A9374D17F8785 /* Pods-JuChengAds_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-JuChengAds_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		D55E7E9296C89C9C37CCFC317273CAEE /* JuChengAds.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = JuChengAds.release.xcconfig; sourceTree = "<group>"; };
+		E56AD9C541EE60C0F343BCC2AD8888C1 /* Pods-JuChengAds_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JuChengAds_Example.release.xcconfig"; sourceTree = "<group>"; };
+		F0B8F8F5051DFD74295421A24E9E22F8 /* Pods-JuChengAds_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JuChengAds_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		F3237DBA21D09C8F0932901F0C4C84CA /* JuChengAds.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = JuChengAds.modulemap; sourceTree = "<group>"; };
+		F8F01B7A2C4100BB92F4700CDECCE145 /* Pods-JuChengAds_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-JuChengAds_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		FC8E309C0E964458847981F27CD7D934 /* Pods-JuChengAds_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JuChengAds_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		FC9E1E1C2B0C0592642282B8DE190703 /* Pods-JuChengAds_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JuChengAds_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0797D6725DA9B6A652D3979A36DCF8FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC49EF1E7BDEC5ECCC46A54BB9FD5139 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2AED57E80523FE79B79537C216180C48 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16F5B4B741E145B5041E8064F7243D6D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		347CE6CC8CD9499D75AB5470887FE9E0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B9C5E48878CDCC85F1E3580A9E6F1BF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0721B214A4870C44E4D172E6A57CFC90 /* JuChengAds */ = {
+			isa = PBXGroup;
+			children = (
+				4AF138460F0BF94BCF70700BE817AD19 /* ReplaceMe.m */,
+				ADB11763F73E97EBD7B477AFADC278F4 /* Pod */,
+				14A79B879CB3F88342602EAE250E873D /* Support Files */,
+			);
+			name = JuChengAds;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		091B413A4DCA36CDEB0F15E5B7528149 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				91B3DB71E64B49014882A5592020FFC4 /* Pods-JuChengAds_Example */,
+				7132550E273B350E256FBA50CF410149 /* Pods-JuChengAds_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		14A79B879CB3F88342602EAE250E873D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				F3237DBA21D09C8F0932901F0C4C84CA /* JuChengAds.modulemap */,
+				1373C04514A49DC98A106EF422562AC9 /* JuChengAds-dummy.m */,
+				3C479ECA1A7CDB2E5C39227621F6A9F5 /* JuChengAds-Info.plist */,
+				1B4DC39F412027E2D7509FD57BEEFA26 /* JuChengAds-prefix.pch */,
+				72E9065F464E812A95616A43915A396C /* JuChengAds-umbrella.h */,
+				71EE906FEFE3552729168B9611D66E8D /* JuChengAds.debug.xcconfig */,
+				D55E7E9296C89C9C37CCFC317273CAEE /* JuChengAds.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/JuChengAds";
+			sourceTree = "<group>";
+		};
+		325A898E375701F164361843D35D1DFD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6A59F8D65298787165D93B74D9233691 /* JuChengAds */,
+				22FC528FE5711507365A718A4941A50F /* Pods-JuChengAds_Example */,
+				477A350770A08743900E04C10BD6C9F9 /* Pods-JuChengAds_Tests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5FF284F6B5D00FC74B015FE50D81E976 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0721B214A4870C44E4D172E6A57CFC90 /* JuChengAds */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		7132550E273B350E256FBA50CF410149 /* Pods-JuChengAds_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A1047DE7DEE1222C223B18ABCDD8453A /* Pods-JuChengAds_Tests.modulemap */,
+				D10818D7E8A0B24C3C0A9374D17F8785 /* Pods-JuChengAds_Tests-acknowledgements.markdown */,
+				94EB1F79D60C57AFFFF4FADCD4E62289 /* Pods-JuChengAds_Tests-acknowledgements.plist */,
+				924212A7DC0DD97F81A574DF2FE2E528 /* Pods-JuChengAds_Tests-dummy.m */,
+				9977A353B2F24CD3823E78D6D0E0E6A0 /* Pods-JuChengAds_Tests-Info.plist */,
+				AD80418982CD3E024FD5205E4E537C67 /* Pods-JuChengAds_Tests-umbrella.h */,
+				FC9E1E1C2B0C0592642282B8DE190703 /* Pods-JuChengAds_Tests.debug.xcconfig */,
+				FC8E309C0E964458847981F27CD7D934 /* Pods-JuChengAds_Tests.release.xcconfig */,
+			);
+			name = "Pods-JuChengAds_Tests";
+			path = "Target Support Files/Pods-JuChengAds_Tests";
+			sourceTree = "<group>";
+		};
+		91B3DB71E64B49014882A5592020FFC4 /* Pods-JuChengAds_Example */ = {
+			isa = PBXGroup;
+			children = (
+				14C17A6C568CEBA76578F3E2539DF0C4 /* Pods-JuChengAds_Example.modulemap */,
+				F8F01B7A2C4100BB92F4700CDECCE145 /* Pods-JuChengAds_Example-acknowledgements.markdown */,
+				3C6B9F9E224AF7C63154F7B09227E808 /* Pods-JuChengAds_Example-acknowledgements.plist */,
+				58FF8ADA895C9DB8F9C39D4F3509A25C /* Pods-JuChengAds_Example-dummy.m */,
+				109982FB21645BCA269C3991C82983CB /* Pods-JuChengAds_Example-frameworks.sh */,
+				81401840EC4F64509B0D7FD6862433CE /* Pods-JuChengAds_Example-Info.plist */,
+				CE376917305A0E55A53C939FDABD042F /* Pods-JuChengAds_Example-umbrella.h */,
+				F0B8F8F5051DFD74295421A24E9E22F8 /* Pods-JuChengAds_Example.debug.xcconfig */,
+				E56AD9C541EE60C0F343BCC2AD8888C1 /* Pods-JuChengAds_Example.release.xcconfig */,
+			);
+			name = "Pods-JuChengAds_Example";
+			path = "Target Support Files/Pods-JuChengAds_Example";
+			sourceTree = "<group>";
+		};
+		ADB11763F73E97EBD7B477AFADC278F4 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				AF38B840FEE413ECBE0FEEC19E8DC13D /* JuChengAds.podspec */,
+				7DEF8B46995F8C598B6055A02B6A9107 /* LICENSE */,
+				2FAC0E5C3E6C9F1A3418389D8DCA30B2 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				5FF284F6B5D00FC74B015FE50D81E976 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				325A898E375701F164361843D35D1DFD /* Products */,
+				091B413A4DCA36CDEB0F15E5B7528149 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		06EF9373BDA925E39CD15635B4FF6778 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87348781AD1E754D557A13FF30CAB32C /* Pods-JuChengAds_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2ED659ED138918C2A2E3BE4A852B754C /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BD8046F5E9EE69937B21739225317A4 /* JuChengAds-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98DEE12266FF9521E2C597BD4FB43652 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7242B11E068AD09DF87395E4A8082528 /* Pods-JuChengAds_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		10E4D134CC4349C02AA9E208A7B5F734 /* Pods-JuChengAds_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B041EB36F84946558838E5068378918 /* Build configuration list for PBXNativeTarget "Pods-JuChengAds_Tests" */;
+			buildPhases = (
+				98DEE12266FF9521E2C597BD4FB43652 /* Headers */,
+				7BA5E6E61ADDB4138149D959102BC8EE /* Sources */,
+				0797D6725DA9B6A652D3979A36DCF8FB /* Frameworks */,
+				47E929E484359D61C51077CC6CAAA24B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				71F6B7F2826C16F4947212C5AFAD4B62 /* PBXTargetDependency */,
+			);
+			name = "Pods-JuChengAds_Tests";
+			productName = Pods_JuChengAds_Tests;
+			productReference = 477A350770A08743900E04C10BD6C9F9 /* Pods-JuChengAds_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+		D8E12D5CB5CDD7B6E29BA1A51A4021BD /* Pods-JuChengAds_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2EEA3A8E6C84D2CE5E355DE2151433C5 /* Build configuration list for PBXNativeTarget "Pods-JuChengAds_Example" */;
+			buildPhases = (
+				06EF9373BDA925E39CD15635B4FF6778 /* Headers */,
+				06F43B6FF2D7AE442A2F5364E00C77E9 /* Sources */,
+				2AED57E80523FE79B79537C216180C48 /* Frameworks */,
+				81581035A42181A568DE561E7DE45FC6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				842E14742E5DD3D929690EF342FB7C01 /* PBXTargetDependency */,
+			);
+			name = "Pods-JuChengAds_Example";
+			productName = Pods_JuChengAds_Example;
+			productReference = 22FC528FE5711507365A718A4941A50F /* Pods-JuChengAds_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+		E24964C80E218AE3A14218B5DB5D2049 /* JuChengAds */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 41C23A4EF75CE1F7EF96F91398114C56 /* Build configuration list for PBXNativeTarget "JuChengAds" */;
+			buildPhases = (
+				2ED659ED138918C2A2E3BE4A852B754C /* Headers */,
+				854579FE1F432A50157F6A90FC16364D /* Sources */,
+				347CE6CC8CD9499D75AB5470887FE9E0 /* Frameworks */,
+				271A5481CE2A4BFC95A9FD82ED9A8BB8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JuChengAds;
+			productName = JuChengAds;
+			productReference = 6A59F8D65298787165D93B74D9233691 /* JuChengAds */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 325A898E375701F164361843D35D1DFD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E24964C80E218AE3A14218B5DB5D2049 /* JuChengAds */,
+				D8E12D5CB5CDD7B6E29BA1A51A4021BD /* Pods-JuChengAds_Example */,
+				10E4D134CC4349C02AA9E208A7B5F734 /* Pods-JuChengAds_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		271A5481CE2A4BFC95A9FD82ED9A8BB8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		47E929E484359D61C51077CC6CAAA24B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81581035A42181A568DE561E7DE45FC6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		06F43B6FF2D7AE442A2F5364E00C77E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1C71901740E370DC374790A76C357EE /* Pods-JuChengAds_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BA5E6E61ADDB4138149D959102BC8EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87035F1652F82710F51EED130122A8AE /* Pods-JuChengAds_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		854579FE1F432A50157F6A90FC16364D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E7E74AB98C5B3EFB5C746731B0FB196 /* JuChengAds-dummy.m in Sources */,
+				5E98FDA553C19E01179230DCFC645DE2 /* ReplaceMe.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		71F6B7F2826C16F4947212C5AFAD4B62 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-JuChengAds_Example";
+			target = D8E12D5CB5CDD7B6E29BA1A51A4021BD /* Pods-JuChengAds_Example */;
+			targetProxy = 93571CB035F55825CD636088690564ED /* PBXContainerItemProxy */;
+		};
+		842E14742E5DD3D929690EF342FB7C01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = JuChengAds;
+			target = E24964C80E218AE3A14218B5DB5D2049 /* JuChengAds */;
+			targetProxy = 22D9BF7189DC44D118211DA0BC3EBF17 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3B49F5F2DCA5EC53CF13A2C5247F659D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D55E7E9296C89C9C37CCFC317273CAEE /* JuChengAds.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/JuChengAds/JuChengAds-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/JuChengAds/JuChengAds-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/JuChengAds/JuChengAds.modulemap";
+				PRODUCT_MODULE_NAME = JuChengAds;
+				PRODUCT_NAME = JuChengAds;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		79453E8F341F408658CBA17BAEB358DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E56AD9C541EE60C0F343BCC2AD8888C1 /* Pods-JuChengAds_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-JuChengAds_Example/Pods-JuChengAds_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-JuChengAds_Example/Pods-JuChengAds_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		A2DBA92B43E858B7C5639F407CABAFD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FC9E1E1C2B0C0592642282B8DE190703 /* Pods-JuChengAds_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-JuChengAds_Tests/Pods-JuChengAds_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-JuChengAds_Tests/Pods-JuChengAds_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CCF054564B550D59A0C0B4A43323574B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0B8F8F5051DFD74295421A24E9E22F8 /* Pods-JuChengAds_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-JuChengAds_Example/Pods-JuChengAds_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-JuChengAds_Example/Pods-JuChengAds_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		D9CDC3AF2B71308415E9A28215B15B88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FC8E309C0E964458847981F27CD7D934 /* Pods-JuChengAds_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-JuChengAds_Tests/Pods-JuChengAds_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-JuChengAds_Tests/Pods-JuChengAds_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		E84D2B20FB731C20A2461BBBF7C38D85 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71EE906FEFE3552729168B9611D66E8D /* JuChengAds.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/JuChengAds/JuChengAds-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/JuChengAds/JuChengAds-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/JuChengAds/JuChengAds.modulemap";
+				PRODUCT_MODULE_NAME = JuChengAds;
+				PRODUCT_NAME = JuChengAds;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2EEA3A8E6C84D2CE5E355DE2151433C5 /* Build configuration list for PBXNativeTarget "Pods-JuChengAds_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCF054564B550D59A0C0B4A43323574B /* Debug */,
+				79453E8F341F408658CBA17BAEB358DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3B041EB36F84946558838E5068378918 /* Build configuration list for PBXNativeTarget "Pods-JuChengAds_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2DBA92B43E858B7C5639F407CABAFD9 /* Debug */,
+				D9CDC3AF2B71308415E9A28215B15B88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		41C23A4EF75CE1F7EF96F91398114C56 /* Build configuration list for PBXNativeTarget "JuChengAds" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E84D2B20FB731C20A2461BBBF7C38D85 /* Debug */,
+				3B49F5F2DCA5EC53CF13A2C5247F659D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

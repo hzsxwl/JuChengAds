@@ -1,0 +1,6 @@
+framework module JuChengAds {
+  umbrella header "JuChengAds-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module Pods_JuChengAds_Example {
+  umbrella header "Pods-JuChengAds_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

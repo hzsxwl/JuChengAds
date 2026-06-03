@@ -1,0 +1,16 @@
+PODS:
+  - JuChengAds (0.1.0)
+
+DEPENDENCIES:
+  - JuChengAds (from `../`)
+
+EXTERNAL SOURCES:
+  JuChengAds:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  JuChengAds: a32dc74dfd4f39974791718c46fdc4db2c6e38f6
+
+PODFILE CHECKSUM: 94df5823ad5a2b404a954e912379ae197990c9db
+
+COCOAPODS: 1.16.2
